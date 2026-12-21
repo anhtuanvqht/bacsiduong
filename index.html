@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BS. Nguyễn Hồng Dương — Da liễu & Phẫu thuật Thẩm mỹ | Đà Nẵng</title>
+<meta name="description" content="Bác sĩ Nguyễn Hồng Dương — Khoa Phẫu thuật Thẩm mỹ, Bệnh viện Da liễu Đà Nẵng. Điều trị mụn, sẹo rỗ, nám, laser, trẻ hoá da và phẫu thuật thẩm mỹ mí mắt tại 346 Nguyễn Tri Phương, Đà Nẵng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================= TOPBAR ======================= -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <a href="tel:+84933941199"><b>0933 941 199</b></a>
+    </span>
+    <span class="tb-item tb-hide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <span data-i18n="topHours">T2–T6: 11:00–20:00 · T7–CN: 09:00–18:00</span>
+    </span>
+    <span class="spacer"></span>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+        <svg class="flag" viewBox="0 0 30 20" id="curFlag"><rect width="30" height="20" fill="#DA251D"/><path fill="#FF0" d="m15 4.6 1.6 4.9h5.2l-4.2 3 1.6 5-4.2-3.1-4.2 3 1.6-4.9-4.2-3h5.2z"/></svg>
+        <span id="curLang">Tiếng Việt</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="lang-menu" id="langMenu" role="menu"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= HEADER ======================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FCADC"/><stop offset="1" stop-color="#0C6E8C"/></linearGradient></defs>
+        <path d="M32 4c9 11 16 19 16 28a16 16 0 0 1-32 0c0-9 7-17 16-28z" fill="url(#lg)"/>
+        <path d="M26 24h7a9 9 0 0 1 0 18h-7z" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
+      </svg>
+      <span>
+        <b>BS Nguyễn Dương</b>
+        <span>Dermatology Clinic</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#bio" data-i18n="navDoctor">Bác sĩ</a>
+      <a href="#expertise" data-i18n="navExpertise">Chuyên môn</a>
+      <a href="#surgery" data-i18n="navSurgery">Phẫu thuật</a>
+      <a href="#surgery" data-i18n="navSurgery">Phẫu thuật</a>
+    <a href="#career" data-i18n="navCareer">Quá trình</a>
+      <a href="#services" data-i18n="navServices">Dịch vụ</a>
+      <a href="#tech" data-i18n="navTech">Công nghệ</a>
+      <a href="#clinic" data-i18n="navClinic">Phòng khám</a>
+      <a href="#reviews" data-i18n="navReviews">Đánh giá</a>
+      <a href="#contact" data-i18n="navContact">Liên hệ</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-pri btn-sm" href="#contact" data-i18n="navCta">Đặt lịch khám</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer-in">
+    <button class="drawer-close" id="drawerClose" aria-label="Close">&times;</button>
+    <h4 style="margin-bottom:14px;color:var(--t700)">Menu</h4>
+    <a href="#bio" data-i18n="navDoctor">Bác sĩ</a>
+    <a href="#expertise" data-i18n="navExpertise">Chuyên môn</a>
+    <a href="#surgery" data-i18n="navSurgery">Phẫu thuật</a>
+    <a href="#career" data-i18n="navCareer">Quá trình</a>
+    <a href="#services" data-i18n="navServices">Dịch vụ</a>
+    <a href="#tech" data-i18n="navTech">Công nghệ</a>
+    <a href="#clinic" data-i18n="navClinic">Phòng khám</a>
+    <a href="#reviews" data-i18n="navReviews">Đánh giá</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" data-i18n="navContact">Liên hệ</a>
+    <a class="btn btn-pri" style="margin-top:18px;width:100%" href="tel:+84933941199">0933 941 199</a>
+  </div>
+</div>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-eyebrow" data-i18n="heroEyebrow">Da liễu · Phẫu thuật thẩm mỹ</span>
+      <h1 data-i18n="heroName">BS. Nguyễn Hồng Dương</h1>
+      <p class="hero-role" data-i18n="heroRole">Bác sĩ Khoa Phẫu thuật Thẩm mỹ — Bệnh viện Da liễu Đà Nẵng</p>
+      <p class="hero-lead" data-i18n="heroLead">Hơn 12 năm theo đuổi một nguyên tắc: soi da kỹ, chẩn đoán đúng, rồi mới điều trị.</p>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="heroChip1">Bệnh viện Da liễu Đà Nẵng</span></span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="heroChip2">12+ năm kinh nghiệm</span></span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="heroChip3">Phác đồ cá nhân hoá</span></span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="heroChip4">Thiết bị đạt chuẩn FDA</span></span>
+      </div>
+      <div class="hero-btns">
+        <a class="btn btn-pri" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-i18n="heroCta1">Đăng ký soi da miễn phí</span></a>
+        <a class="btn btn-light" href="tel:+84933941199"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-i18n="heroCta2">Gọi hotline</span></a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="img/bs-duong-portrait-3.jpg" alt="BS. Nguyễn Hồng Dương" fetchpriority="high">
+      <span class="hero-badge" data-i18n="heroBadge">Làm đẹp chuẩn y khoa — an tâm từ kết quả</span>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 40c240 36 480 36 720 18S1200 4 1440 24v46H0z"/></svg>
+</section>
+
+<!-- ======================= STATS ======================= -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>12+</b><span data-i18n="statYears">Năm kinh nghiệm</span></div>
+    <div class="stat"><b>3.000+</b><span data-i18n="statPatients">Ca điều trị da mỗi năm</span></div>
+    <div class="stat"><b>6</b><span data-i18n="statTech">Dòng công nghệ chủ lực</span></div>
+    <div class="stat"><b>4</b><span data-i18n="statLangs">Ngôn ngữ phục vụ</span></div>
+  </div>
+</div>
+
+<!-- ======================= BIO ======================= -->
+<section class="sec" id="bio" style="padding-top:26px">
+  <div class="wrap bio-grid">
+    <div class="bio-photo rv">
+      <img src="img/bs-duong-portrait-2.jpg" alt="BS. Nguyễn Hồng Dương" loading="lazy">
+    </div>
+    <div class="bio-body rv">
+      <span class="tag" data-i18n="bioTag">Hồ sơ bác sĩ</span>
+      <h2 data-i18n="bioTitle">Lý lịch &amp; nền tảng chuyên môn</h2>
+      <div style="margin-top:20px">
+        <p data-i18n="bioP1">Bác sĩ Nguyễn Hồng Dương hiện công tác tại Khoa Phẫu thuật Thẩm mỹ — Bệnh viện Da liễu Đà Nẵng.</p>
+        <p data-i18n="bioP2">Bác sĩ theo hướng da liễu lâm sàng kết hợp thẩm mỹ nội khoa.</p>
+        <p data-i18n="bioP3">Bác sĩ thường xuyên tham dự và báo cáo tại các hội nghị da liễu thẩm mỹ trong nước.</p>
+      </div>
+      <dl class="bio-facts">
+        <div class="fact"><dt data-i18n="bioLabelName">Họ và tên</dt><dd>Nguyễn Hồng Dương</dd></div>
+        <div class="fact"><dt data-i18n="bioLabelSpec">Chuyên khoa</dt><dd data-i18n="bioSpec">Da liễu — Phẫu thuật thẩm mỹ</dd></div>
+        <div class="fact"><dt data-i18n="bioLabelWork">Nơi công tác</dt><dd data-i18n="bioWork">Bệnh viện Da liễu Đà Nẵng · Phòng khám Thẩm mỹ BS Nguyễn Dương</dd></div>
+        <div class="fact"><dt data-i18n="bioLabelFocus">Thế mạnh</dt><dd data-i18n="bioFocus">Mụn · Sẹo rỗ · Nám · Laser · Phẫu thuật mí mắt</dd></div>
+        <div class="fact"><dt data-i18n="bioLabelLang">Tiếp nhận khách</dt><dd data-i18n="bioLang">Việt · Anh · Hàn · Trung</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EXPERTISE ======================= -->
+<section class="sec sec-sand" id="expertise">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="expTag">Chuyên môn da liễu</span>
+      <h2 data-i18n="expTitle">Bác sĩ điều trị những gì</h2>
+      <p class="lead" data-i18n="expLead">Bốn nhóm bệnh lý da chiếm phần lớn lịch khám.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.4"/><circle cx="15" cy="14" r="1.4"/><circle cx="14.5" cy="8.5" r="1"/></svg></div>
+        <h3 data-i18n="exp1T">Mụn trứng cá</h3><p data-i18n="exp1D"></p>
+      </div>
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18c3-2 4-6 7-6s4 4 9 2"/><path d="M4 12c3-2 4-6 7-6s4 4 9 2"/></svg></div>
+        <h3 data-i18n="exp2T">Sẹo rỗ &amp; sẹo xấu</h3><p data-i18n="exp2D"></p>
+      </div>
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></div>
+        <h3 data-i18n="exp3T">Rối loạn sắc tố</h3><p data-i18n="exp3D"></p>
+      </div>
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 7 3.5C19 16.6 12 21 12 21z"/></svg></div>
+        <h3 data-i18n="exp4T">Bệnh lý da thường gặp</h3><p data-i18n="exp4D"></p>
+      </div>
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c4 3 7 6 7 10a7 7 0 0 1-14 0c0-4 3-7 7-10z"/><path d="M12 17v-5"/></svg></div>
+        <h3 data-i18n="exp5T">Trẻ hoá &amp; nâng cơ</h3><p data-i18n="exp5D"></p>
+      </div>
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.5 3.5 20.5 9.5 9 21H3v-6z"/><path d="m12 6 6 6"/></svg></div>
+        <h3 data-i18n="exp6T">Thủ thuật da liễu</h3><p data-i18n="exp6D"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SURGERY ======================= -->
+<section class="sec surg" id="surgery">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="sgTag">Phẫu thuật thẩm mỹ</span>
+      <h2 data-i18n="sgTitle">Phẫu thuật mí mắt</h2>
+      <p class="lead" data-i18n="sgLead"></p>
+    </div>
+
+    <div class="safe rv">
+      <span class="safe-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5.5V11c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5.5z"/><path d="m9 12 2 2 4-4"/></svg><span data-i18n="sgSafe1">Phòng mổ đạt chuẩn Bộ Y tế</span></span>
+      <span class="safe-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5.5V11c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5.5z"/><path d="m9 12 2 2 4-4"/></svg><span data-i18n="sgSafe2">Quy trình vô khuẩn tuyệt đối</span></span>
+      <span class="safe-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5.5V11c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5.5z"/><path d="m9 12 2 2 4-4"/></svg><span data-i18n="sgSafe3">Bác sĩ chuyên khoa trực tiếp mổ</span></span>
+    </div>
+
+    <div class="grid g3" style="margin-top:34px">
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg></div><h3 data-i18n="sg1T">Cắt mí trên</h3><p data-i18n="sg1D"></p></div>
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13s3.6-5 9-5 9 5 9 5"/><path d="M7.5 9.6 6 7M12 8V5M16.5 9.6 18 7"/></svg></div><h3 data-i18n="sg2T">Nhấn mí</h3><p data-i18n="sg2D"></p></div>
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></div><h3 data-i18n="sg3T">Chỉnh sửa mí hỏng</h3><p data-i18n="sg3D"></p></div>
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10s3-4 8-4 8 4 8 4"/><path d="M5 15c2.5 2 11.5 2 14 0"/></svg></div><h3 data-i18n="sg4T">Bọng mỡ mi dưới</h3><p data-i18n="sg4D"></p></div>
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.5 3.5 20.5 9.5 9 21H3v-6z"/><path d="m12 6 6 6"/></svg></div><h3 data-i18n="sg5T">Thiết kế dáng mí trước mổ</h3><p data-i18n="sg5D"></p></div>
+      <div class="card eye rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 8.6A8.5 8.5 0 1 1 12 3.5"/><path d="M12 7v5l3 2"/></svg></div><h3 data-i18n="sg6T">Theo dõi hậu phẫu</h3><p data-i18n="sg6D"></p></div>
+    </div>
+
+    <p class="note rv" data-i18n="sgNote"></p>
+  </div>
+</section>
+
+<!-- ======================= CAREER ======================= -->
+<section class="sec" id="career">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag" data-i18n="careerTag">Quá trình công tác &amp; đào tạo</span>
+      <h2 data-i18n="careerTitle">Đường đi của một bác sĩ da liễu</h2>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr;gap:40px">
+      <div class="tl rv">
+        <div class="tl-item"><h3 data-i18n="c1T"></h3><p data-i18n="c1D"></p></div>
+        <div class="tl-item"><h3 data-i18n="c2T"></h3><p data-i18n="c2D"></p></div>
+        <div class="tl-item"><h3 data-i18n="c3T"></h3><p data-i18n="c3D"></p></div>
+        <div class="tl-item"><h3 data-i18n="c4T"></h3><p data-i18n="c4D"></p></div>
+        <div class="tl-item"><h3 data-i18n="c5T"></h3><p data-i18n="c5D"></p></div>
+        <div class="tl-item"><h3 data-i18n="c6T"></h3><p data-i18n="c6D"></p></div>
+      </div>
+    </div>
+
+    <div class="sec-head center rv" style="margin-top:72px">
+      <span class="tag" data-i18n="certTag">Hội nghị &amp; chuyển giao</span>
+      <h2 data-i18n="certTitle">Cập nhật liên tục, không dừng ở bằng cấp</h2>
+    </div>
+    <div class="grid g3">
+      <figure class="pcard rv" style="margin:0"><img src="img/hoi-nghi-vnad.jpg" alt="VNAD" loading="lazy"><p data-i18n="cert1"></p></figure>
+      <figure class="pcard rv" style="margin:0"><img src="img/celluma-elite.jpg" alt="Celluma Elite" loading="lazy"><p data-i18n="cert2"></p></figure>
+      <figure class="pcard rv" style="margin:0"><img src="img/thiet-bi-suprema.jpg" alt="Suprema Quanta System" loading="lazy"><p data-i18n="cert3"></p></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SERVICES ======================= -->
+<section class="sec sec-mist" id="services">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="svTag">Dịch vụ</span>
+      <h2 data-i18n="svTitle">Danh mục điều trị tại phòng khám</h2>
+      <p class="lead" data-i18n="svLead"></p>
+    </div>
+    <div class="grid g4">
+      <div class="svc rv"><span class="n">01</span><div><h3 data-i18n="sv1"></h3><p data-i18n="sv1d"></p></div></div>
+      <div class="svc rv"><span class="n">02</span><div><h3 data-i18n="sv2"></h3><p data-i18n="sv2d"></p></div></div>
+      <div class="svc rv"><span class="n">03</span><div><h3 data-i18n="sv3"></h3><p data-i18n="sv3d"></p></div></div>
+      <div class="svc rv"><span class="n">04</span><div><h3 data-i18n="sv4"></h3><p data-i18n="sv4d"></p></div></div>
+      <div class="svc rv"><span class="n">05</span><div><h3 data-i18n="sv5"></h3><p data-i18n="sv5d"></p></div></div>
+      <div class="svc rv"><span class="n">06</span><div><h3 data-i18n="sv6"></h3><p data-i18n="sv6d"></p></div></div>
+      <div class="svc rv"><span class="n">07</span><div><h3 data-i18n="sv7"></h3><p data-i18n="sv7d"></p></div></div>
+      <div class="svc rv"><span class="n">08</span><div><h3 data-i18n="sv8"></h3><p data-i18n="sv8d"></p></div></div>
+      <div class="svc rv"><span class="n">09</span><div><h3 data-i18n="sv9"></h3><p data-i18n="sv9d"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TECHNOLOGY ======================= -->
+<section class="sec" id="tech">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="techTag">Công nghệ &amp; thiết bị</span>
+      <h2 data-i18n="techTitle">Máy móc chính hãng, có chuyển giao kỹ thuật</h2>
+      <p class="lead" data-i18n="techLead"></p>
+    </div>
+    <div class="grid g3">
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h14l-2 7H7z"/><path d="M12 10v8M9 21h6"/></svg></div><h3 data-i18n="t1T"></h3><p data-i18n="t1D"></p></div>
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M7 7v12M12 7v12M17 7v12"/><path d="M4 20h16"/></svg></div><h3 data-i18n="t2T"></h3><p data-i18n="t2D"></p></div>
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3.4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div><h3 data-i18n="t3T"></h3><p data-i18n="t3D"></p></div>
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m18 2 4 4M20 4 9 15l-3 5 5-3L22 6z"/><path d="M11 13 7 9"/></svg></div><h3 data-i18n="t4T"></h3><p data-i18n="t4D"></p></div>
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h3l2-6 4 14 3-9 2 3h4"/></svg></div><h3 data-i18n="t5T"></h3><p data-i18n="t5D"></p></div>
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><h3 data-i18n="t6T"></h3><p data-i18n="t6D"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROCESS ======================= -->
+<section class="sec sec-sand">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="procTag">Quy trình</span>
+      <h2 data-i18n="procTitle">Năm bước, không bỏ bước nào</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><b>1</b><h3 data-i18n="p1T"></h3><p data-i18n="p1D"></p></div>
+      <div class="step rv"><b>2</b><h3 data-i18n="p2T"></h3><p data-i18n="p2D"></p></div>
+      <div class="step rv"><b>3</b><h3 data-i18n="p3T"></h3><p data-i18n="p3D"></p></div>
+      <div class="step rv"><b>4</b><h3 data-i18n="p4T"></h3><p data-i18n="p4D"></p></div>
+      <div class="step rv"><b>5</b><h3 data-i18n="p5T"></h3><p data-i18n="p5D"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CLINIC ======================= -->
+<section class="sec" id="clinic">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="clinicTag">Không gian phòng khám</span>
+      <h2 data-i18n="clinicTitle">346 Nguyễn Tri Phương, Đà Nẵng</h2>
+      <p class="lead" data-i18n="clinicLead"></p>
+    </div>
+    <div class="gal rv">
+      <a href="#clinic"><img src="img/phong-kham-1.jpg" alt="Phòng khám" loading="lazy"></a>
+      <a href="#clinic"><img src="img/phong-kham-3.jpg" alt="Khu tiếp đón" loading="lazy"></a>
+      <a href="#clinic"><img src="img/dieu-tri-1.jpg" alt="Điều trị" loading="lazy"></a>
+      <a href="#clinic"><img src="img/tu-van-1.jpg" alt="Tư vấn" loading="lazy"></a>
+      <a href="#clinic"><img src="img/phong-kham-4.jpg" alt="Phòng khám" loading="lazy"></a>
+      <a href="#clinic"><img src="img/dieu-tri-2.jpg" alt="Thủ thuật" loading="lazy"></a>
+      <a href="#clinic"><img src="img/tu-van-3.jpg" alt="Tư vấn" loading="lazy"></a>
+      <a href="#clinic"><img src="img/phong-kham-2.jpg" alt="Đội ngũ" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= REVIEWS ======================= -->
+<section class="sec sec-sand" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="rvTag">Khách hàng nói gì</span>
+      <h2 data-i18n="rvTitle">4,8/5 trên Google, từ 163 lượt đánh giá</h2>
+      <p class="lead" data-i18n="rvLead"></p>
+    </div>
+
+    <div class="score rv">
+      <div class="score-num">
+        <b data-i18n="rvScore">4,8</b>
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <small data-i18n="rvScoreNote">Điểm trung bình trên Google Maps</small>
+      </div>
+      <div class="score-sep"></div>
+      <div class="score-meta">
+        <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#4285F4" d="M45 24.3c0-1.6-.1-2.7-.4-3.9H24v7.1h12c-.2 1.9-1.5 4.7-4.4 6.6l6.7 5.2c4-3.7 6.7-9.1 6.7-15z"/>
+          <path fill="#34A853" d="M24 46c5.8 0 10.7-1.9 14.3-5.2l-6.8-5.3c-1.8 1.3-4.3 2.2-7.5 2.2-5.7 0-10.6-3.8-12.3-9l-7 5.4C8.2 41.2 15.5 46 24 46z"/>
+          <path fill="#FBBC05" d="M11.7 28.7A13.5 13.5 0 0 1 11 24c0-1.6.3-3.2.7-4.7l-7-5.4A22 22 0 0 0 2 24c0 3.5.9 6.9 2.7 10.1z"/>
+          <path fill="#EA4335" d="M24 10.6c4 0 6.8 1.7 8.4 3.2l6.1-6C34.7 4.3 29.8 2 24 2 15.5 2 8.2 6.8 4.7 13.9l7 5.4c1.7-5.2 6.6-8.7 12.3-8.7z"/>
+        </svg>
+        <b data-i18n="rvCount">163 lượt đánh giá</b>
+        <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/place/Ph%C3%B2ng+kh%C3%A1m+th%E1%BA%A9m+m%E1%BB%B9+Bs+D%C6%B0%C6%A1ng/@16.0558059,108.2092984,17z" target="_blank" rel="noopener" data-i18n="rvAll">Đọc tất cả đánh giá trên Google →</a>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:34px">
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv1"></blockquote>
+        <figcaption><span class="av" style="--c:#0C6E8C">L</span><span><b data-i18n="rv1n">Lan Anh Ngô Thị</b><em data-i18n="rv1t"></em></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv2"></blockquote>
+        <figcaption><span class="av" style="--c:#17A2BE">P</span><span><b data-i18n="rv2n">Phương Hoàng Mỹ</b><em data-i18n="rv2t"></em></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv3"></blockquote>
+        <figcaption><span class="av" style="--c:#C19A3E">D</span><span><b data-i18n="rv3n">Diễm Quỳnh Phạm</b><em data-i18n="rv3t"></em></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv4"></blockquote>
+        <figcaption><span class="av" style="--c:#07323F">L</span><span><b data-i18n="rv4n">Ly Phùng</b><em data-i18n="rv4t"></em><i class="guide" data-i18n="rvGuide">Local Guide</i></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv5"></blockquote>
+        <figcaption><span class="av" style="--c:#10859F">T</span><span><b data-i18n="rv5n">Thùy Tiên Lã Thị</b><em data-i18n="rv5t"></em></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+      <figure class="review rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="rv6"></blockquote>
+        <figcaption><span class="av" style="--c:#5F7B86">N</span><span><b data-i18n="rv6n">Nguyễn Thi</b><em data-i18n="rv6t"></em></span></figcaption>
+        <small class="orig" data-i18n="rvOrig"></small>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BOOKING ======================= -->
+<section class="sec book" id="contact">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <span class="tag" data-i18n="formTag">Đăng ký</span>
+      <h2 data-i18n="formTitle">Đặt lịch soi da &amp; tư vấn miễn phí</h2>
+      <p class="lead" data-i18n="formLead"></p>
+      <dl class="info-list">
+        <div class="info">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><dt data-i18n="infoHotline">Hotline</dt><dd><a href="tel:+84933941199">0933 941 199</a> &nbsp;·&nbsp; <a href="tel:+84925298879">0925 298 879</a></dd></div>
+        </div>
+        <div class="info">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><dt data-i18n="infoAddress">Địa chỉ</dt><dd data-i18n="topAddr">346 Nguyễn Tri Phương, P. Hoà Cường, TP. Đà Nẵng</dd></div>
+        </div>
+        <div class="info">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <div><dt data-i18n="infoHours">Giờ làm việc</dt><dd data-i18n="infoHoursV" data-i18n-html="1">Thứ 2 – Thứ 6: 11:00 – 20:00<br>Thứ 7 &amp; Chủ nhật: 09:00 – 18:00</dd></div>
+        </div>
+        <div class="info">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><dt data-i18n="infoEmail">Email</dt><dd><a href="mailto:pktm.bsduong@gmail.com">pktm.bsduong@gmail.com</a></dd></div>
+        </div>
+        <div class="info">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></span>
+          <div><dt data-i18n="infoFb">Fanpage</dt><dd><a href="https://www.facebook.com/dalieudanang.bsducbsduong/" target="_blank" rel="noopener">Phòng Khám Thẩm Mỹ BS Dương</a></dd></div>
+        </div>
+      </dl>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=346+Nguy%E1%BB%85n+Tri+Ph%C6%B0%C6%A1ng%2C+H%C3%B2a+C%C6%B0%E1%BB%9Dng%2C+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener">
+        <span class="map-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <b>346 Nguyễn Tri Phương</b>
+        <em data-i18n="mapAddr">Phường Hoà Cường, TP. Đà Nẵng</em>
+        <span class="map-cta" data-i18n="mapCta">Mở trên Google Maps →</span>
+      </a>
+    </div>
+
+    <form class="form rv" id="bookForm" novalidate>
+      <div class="form-body">
+        <div class="field"><label for="nm" data-i18n="fName">Họ và tên</label><input id="nm" name="nm" type="text" data-i18n-ph="fNameP" placeholder="Nguyễn Văn A" required></div>
+        <div class="field"><label for="ph" data-i18n="fPhone">Số điện thoại / Zalo</label><input id="ph" name="ph" type="tel" data-i18n-ph="fPhoneP" placeholder="09xx xxx xxx" required></div>
+        <div class="field">
+          <label for="is" data-i18n="fIssue">Vấn đề da đang gặp</label>
+          <select id="is" name="is">
+            <option value="" data-i18n="fIssue0">— Chọn vấn đề —</option>
+            <option data-i18n="fIssue1">Mụn trứng cá</option>
+            <option data-i18n="fIssue2">Sẹo rỗ, sẹo thâm</option>
+            <option data-i18n="fIssue3">Nám, tàn nhang</option>
+            <option data-i18n="fIssue4">Lão hoá, chùng nhão</option>
+            <option data-i18n="fIssue5">Triệt lông</option>
+            <option data-i18n="fIssue6">Bệnh lý da khác</option>
+          </select>
+        </div>
+        <div class="field"><label for="nt" data-i18n="fNote">Mô tả thêm</label><textarea id="nt" name="nt" data-i18n-ph="fNoteP" placeholder="Tình trạng da…"></textarea></div>
+        <button type="submit" class="btn btn-pri" data-i18n="fSubmit">Gửi đăng ký</button>
+        <p class="privacy" data-i18n="fPrivacy"></p>
+      </div>
+      <div class="ok" id="okBox">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg></div>
+        <h3 data-i18n="fOkT">Đã ghi nhận đăng ký!</h3>
+        <p data-i18n="fOkD"></p>
+        <a class="btn btn-ghost" style="margin-top:18px" href="tel:+84933941199">0933 941 199</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ======================= FAQ ======================= -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="tag" data-i18n="faqTag">Hỏi đáp</span>
+      <h2 data-i18n="faqTitle">Câu hỏi thường gặp</h2>
+    </div>
+    <div class="faq rv">
+      <details class="q"><summary data-i18n="q1"></summary><div class="a" data-i18n="a1"></div></details>
+      <details class="q"><summary data-i18n="q2"></summary><div class="a" data-i18n="a2"></div></details>
+      <details class="q"><summary data-i18n="q3"></summary><div class="a" data-i18n="a3"></div></details>
+      <details class="q"><summary data-i18n="q4"></summary><div class="a" data-i18n="a4"></div></details>
+      <details class="q"><summary data-i18n="q5"></summary><div class="a" data-i18n="a5"></div></details>
+      <details class="q"><summary data-i18n="q6"></summary><div class="a" data-i18n="a6"></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BAND ======================= -->
+<section class="band">
+  <div class="wrap">
+    <h2 data-i18n="ctaTitle">Làn da của bạn xứng đáng được khám đúng</h2>
+    <p data-i18n="ctaLead"></p>
+    <div class="btns">
+      <a class="btn btn-pri" href="tel:+84933941199" data-i18n="ctaBtn1">Gọi 0933 941 199</a>
+      <a class="btn btn-light" href="https://www.facebook.com/dalieudanang.bsducbsduong/" target="_blank" rel="noopener" data-i18n="ctaBtn2">Nhắn Fanpage</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <div class="brand" style="margin-bottom:14px">
+        <svg class="mark" viewBox="0 0 64 64"><path d="M32 4c9 11 16 19 16 28a16 16 0 0 1-32 0c0-9 7-17 16-28z" fill="#7FCADC"/><path d="M26 24h7a9 9 0 0 1 0 18h-7z" fill="none" stroke="#061F29" stroke-width="3.4" stroke-linejoin="round"/></svg>
+        <span><b>BS Nguyễn Dương</b><span>Dermatology Clinic</span></span>
+      </div>
+      <p data-i18n="ftAbout"></p>
+    </div>
+    <div>
+      <h4 data-i18n="ftLinks">Liên kết</h4>
+      <ul>
+        <li><a href="#bio" data-i18n="navDoctor">Bác sĩ</a></li>
+        <li><a href="#expertise" data-i18n="navExpertise">Chuyên môn</a></li>
+        <li><a href="#surgery" data-i18n="navSurgery">Phẫu thuật</a></li>
+        <li><a href="#services" data-i18n="navServices">Dịch vụ</a></li>
+        <li><a href="#tech" data-i18n="navTech">Công nghệ</a></li>
+        <li><a href="#reviews" data-i18n="navReviews">Đánh giá</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-i18n="ftContact">Liên hệ</h4>
+      <ul>
+        <li><a href="tel:+84933941199">0933 941 199 · 0925 298 879</a></li>
+        <li><a href="mailto:pktm.bsduong@gmail.com">pktm.bsduong@gmail.com</a></li>
+        <li data-i18n="topAddr">346 Nguyễn Tri Phương, P. Hoà Cường, TP. Đà Nẵng</li>
+        <li><a href="https://www.facebook.com/dalieudanang.bsducbsduong/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><p class="ftr-bot">© 2026 Phòng khám Thẩm mỹ BS Nguyễn Dương. <span data-i18n="ftRights"></span></p></div>
+</footer>
+
+<div class="fab" id="fab">
+  <a class="call" href="tel:+84933941199" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="zalo" href="https://zalo.me/0933941199" target="_blank" rel="noopener" aria-label="Zalo">Zalo</a>
+  <a class="fb" href="https://m.me/dalieudanang.bsducbsduong" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.3 2 2 6.2 2 11.8c0 3.2 1.4 6 3.7 7.8V24l3.4-1.9c.9.3 1.9.4 2.9.4 5.7 0 10-4.2 10-9.8S17.7 2 12 2zm1 13.2-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>
+</div>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+84933941199"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-i18n="barCall">Gọi ngay</span></a>
+  <a href="https://zalo.me/0933941199" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-2.8-.4L3 21l1.6-4.8A8.3 8.3 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg><span data-i18n="barZalo">Zalo</span></a>
+  <a class="mbar-cta" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-i18n="barBook">Đặt lịch</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
